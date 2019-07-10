@@ -2,3 +2,4 @@
 * [Git](Git)
 * [Links](Links)
 * [Maven](Maven)
+* [Release](Release)
