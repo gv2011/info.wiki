@@ -3,6 +3,7 @@
 * List: `git tag`
 * Push: `git push origin <tag_name>`
 * Remove untracked files: `git clean -f`
+* Merge: `git merge <branch> --no-commit`
 
 ***
 [Home](Home)
