@@ -1,14 +1,9 @@
-Show current branch:
+Show current branch: `hg identify -b`
 
-`hg identify -b`
-
-List branches: 
-
-`hg branches`
+List branches: `hg branches`
 
 
-Check out local branch:
+Check out local branch: `hg update -c <branch-name>`
+  -C means: overwrite current working area
 
-`hg update -c <branch-name>`
-
--C means: overwrite current working area
+Push local branch as new remote branch: `hg push --new-branch`
