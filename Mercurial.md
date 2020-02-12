@@ -1,3 +1,7 @@
+Show current branch:
+
+`hg identify -b`
+
 List branches: 
 
 `hg branches`
