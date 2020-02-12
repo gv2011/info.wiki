@@ -2,5 +2,6 @@
 * [Git](Git)
 * [Links](Links)
 * [Maven](Maven)
+* [Mercurial](Mercurial)
 * [Release](Release)
 * [Logback](Logback)
