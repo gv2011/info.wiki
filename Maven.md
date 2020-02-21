@@ -3,5 +3,7 @@
 
 * [Remote Repository Layout](https://cwiki.apache.org/confluence/display/MAVEN/Remote+repository+layout)
 
+* [Packaging to multiple Java versions](https://www.oxymorus.com/maven-package-to-multiple-java-versions/)
+
 ***
 [Home](Home)
