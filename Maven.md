@@ -5,5 +5,7 @@
 
 * [Packaging to multiple Java versions](https://www.oxymorus.com/maven-package-to-multiple-java-versions/)
 
+* Change version: `mvn versions:set -DnewVersion=<new_version>`
+
 ***
 [Home](Home)
