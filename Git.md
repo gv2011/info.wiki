@@ -2,6 +2,7 @@
 * Delete local: `git branch -d <branch_name>`
 * Force delete local (if un-merged): `git branch -D <branch_name>`
 * Merge: `git merge <branch> --no-commit`
+* List remote branches: `git branch -r` ([see also](https://stackoverflow.com/questions/3471827/how-do-i-list-all-remote-branches-in-git-1-7))
 
 ## Tags
 * List: `git tag`
