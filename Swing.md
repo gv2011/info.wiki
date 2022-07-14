@@ -1,5 +1,3 @@
-Example:
-
 `package com.example.nbex;`
 
 `public class MainPanel extends javax.swing.JPanel {`
