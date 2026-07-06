@@ -11,5 +11,9 @@
 * Remove untracked files: `git clean -f`
 * List remote tags: `git ls-remote --tags origin` or `git ls-remote --tags`
 
+## Submodules
+A 'submodule' references a specific commit of some remote repository, the contents of that commit can be checked out as a subfolder of the containing repository. Additionally, a 'tracked' branch can be referenced, supporting an update mechanism to newer commits on that branch.
+
+
 ***
 [Home](Home)
